@@ -1,6 +1,7 @@
+
 Shri Gurubhyo Namaah
 Pacific time Chaandramaana Panchangam
-Date and time created: 2026/12/06 12:38
+Date and time created: 2026/12/15 09:35
 Samvatsaram: Paraabhava
 Ayanam: Dakshinaayanam
 Ruthu: Hemantha
@@ -9,113 +10,66 @@ Paksham: Shukla
 
 Thithi details
 ================
-Prathama: 2026/12/08 16:51 to 2026/12/09 19:16
-Dwitheeya: 2026/12/09 19:16 to 2026/12/10 21:53
-Trutheeya: 2026/12/10 21:53 to 2026/12/12 00:36
-Chathurthi: 2026/12/12 00:36 to 2026/12/13 03:18
-Panchami: 2026/12/13 03:18 to 2026/12/14 05:46
-Shashti: 2026/12/14 05:46 to 2026/12/15 07:49
 Sapthami: 2026/12/15 07:49 to 2026/12/16 09:16
 Ashtami: 2026/12/16 09:16 to 2026/12/17 09:56
+Navami: 2026/12/17 09:56 to 2026/12/18 09:44
+Dashami: 2026/12/18 09:44 to 2026/12/19 08:39
+Ekadashi: 2026/12/19 08:39 to 2026/12/20 06:45
+Dwadashi: 2026/12/20 06:45 to 2026/12/21 04:06
+Tryodashi: 2026/12/21 04:06 to 2026/12/22 00:54
+Chathurdashi: 2026/12/22 00:54 to 2026/12/22 21:17
+Pournamaasi: 2026/12/22 21:17 to 2026/12/23 17:28
 
 Nakshatram details
 =================
-Jyeshtaa: 2026/12/08 04:44 to 2026/12/09 07:28
-Mula: 2026/12/09 07:28 to 2026/12/10 10:26
-Poorvaashada: 2026/12/10 10:26 to 2026/12/11 13:32
-Uttaraashada: 2026/12/11 13:32 to 2026/12/12 16:40
-Shravana: 2026/12/12 16:40 to 2026/12/13 19:40
-Shravishta: 2026/12/13 19:40 to 2026/12/14 22:20
 Shatabhishak: 2026/12/14 22:20 to 2026/12/16 00:30
 Poorvaproshtapada: 2026/12/16 00:30 to 2026/12/17 01:58
+Uttaraproshtapada: 2026/12/17 01:58 to 2026/12/18 02:38
+Revathi: 2026/12/18 02:38 to 2026/12/19 02:26
+Ashwini: 2026/12/19 02:26 to 2026/12/20 01:24
+Apabharani: 2026/12/20 01:24 to 2026/12/20 23:37
+Krutthika: 2026/12/20 23:37 to 2026/12/21 21:14
+Rohini: 2026/12/21 21:14 to 2026/12/22 18:25
+Mrugasheersham: 2026/12/22 18:25 to 2026/12/23 15:21
+Aardra: 2026/12/23 15:21 to 2026/12/24 12:15
 
 Yogam details
 =============
-Dhruthihi: 2026/12/07 18:32 to 2026/12/08 19:05
-Shoolaha: 2026/12/08 19:05 to 2026/12/09 19:50
-Gandaha: 2026/12/09 19:50 to 2026/12/10 20:44
-Vruddhihi: 2026/12/10 20:44 to 2026/12/11 21:42
-Dhruvaha: 2026/12/11 21:42 to 2026/12/12 22:40
-Vyaaghaathaha: 2026/12/12 22:40 to 2026/12/13 23:30
-Harshanaha: 2026/12/13 23:30 to 2026/12/15 00:03
 Vajram: 2026/12/15 00:03 to 2026/12/16 00:12
 Siddhihi: 2026/12/16 00:12 to 2026/12/16 23:47
+Vyateepaath: 2026/12/16 23:47 to 2026/12/17 22:45
+Vareeyaan: 2026/12/17 22:45 to 2026/12/18 21:01
+Parighaha: 2026/12/18 21:01 to 2026/12/19 18:36
+Shivaha: 2026/12/19 18:36 to 2026/12/20 15:34
+Siddhaha: 2026/12/20 15:34 to 2026/12/21 11:59
+Saadhyaha: 2026/12/21 11:59 to 2026/12/22 07:59
+Shubhaha: 2026/12/22 07:59 to 2026/12/23 03:42
+Shuklaha: 2026/12/23 03:42 to 2026/12/23 23:18
 
 Karanam details
 ================
-Kimstughna: 2026/12/08 16:51 to 2026/12/09 06:02
-Bavaha: 2026/12/09 06:02 to 2026/12/09 19:16
-Baalavaha: 2026/12/09 19:16 to 2026/12/10 08:33
-Kowlavaha: 2026/12/10 08:33 to 2026/12/10 21:53
-Taithilaha: 2026/12/10 21:53 to 2026/12/11 11:14
-Garaja: 2026/12/11 11:14 to 2026/12/12 00:36
-Vanijaha: 2026/12/12 00:36 to 2026/12/12 13:58
-Vishtihi/Bhadra: 2026/12/12 13:58 to 2026/12/13 03:18
-Bavaha: 2026/12/13 03:18 to 2026/12/13 16:34
-Baalavaha: 2026/12/13 16:34 to 2026/12/14 05:46
-Kowlavaha: 2026/12/14 05:46 to 2026/12/14 18:52
-Taithilaha: 2026/12/14 18:52 to 2026/12/15 07:49
-Garaja: 2026/12/15 07:49 to 2026/12/15 20:38
 Vanijaha: 2026/12/15 20:38 to 2026/12/16 09:16
 Vishtihi/Bhadra: 2026/12/16 09:16 to 2026/12/16 21:42
 Bavaha: 2026/12/16 21:42 to 2026/12/17 09:56
+Baalavaha: 2026/12/17 09:56 to 2026/12/17 21:57
+Kowlavaha: 2026/12/17 21:57 to 2026/12/18 09:44
+Taithilaha: 2026/12/18 09:44 to 2026/12/18 21:18
+Garaja: 2026/12/18 21:18 to 2026/12/19 08:39
+Vanijaha: 2026/12/19 08:39 to 2026/12/19 19:48
+Vishtihi/Bhadra: 2026/12/19 19:48 to 2026/12/20 06:45
+Bavaha: 2026/12/20 06:45 to 2026/12/20 17:30
+Baalavaha: 2026/12/20 17:30 to 2026/12/21 04:06
+Kowlavaha: 2026/12/21 04:06 to 2026/12/21 14:34
+Taithilaha: 2026/12/21 14:34 to 2026/12/22 00:54
+Garaja: 2026/12/22 00:54 to 2026/12/22 11:08
+Vanijaha: 2026/12/22 11:08 to 2026/12/22 21:17
+Vishtihi/Bhadra: 2026/12/22 21:17 to 2026/12/23 07:23
+Bavaha: 2026/12/23 07:23 to 2026/12/23 17:28
+Baalavaha: 2026/12/23 17:28 to 2026/12/24 03:32
+Kowlavaha: 2026/12/24 03:32 to 2026/12/24 13:37
 
 Vaasaram details:
 =============
-
-2026/12/07: Monday, Indu
-Sunrise:  07:37:27
-Maadhyaanhika kaalam: 11:09:15 to 12:55:09
-Aparaanha kaalam: 12:55:09 to 14:41:03
-Sunset: 16:26:58
-
-2026/12/08: Tuesday, Bhowma
-Sunrise:  07:38:26
-Maadhyaanhika kaalam: 11:09:48 to 12:55:29
-Aparaanha kaalam: 12:55:29 to 14:41:10
-Sunset: 16:26:52
-
-2026/12/09: Wednesday, Sowmya
-Sunrise:  07:39:24
-Maadhyaanhika kaalam: 11:10:22 to 12:55:51
-Aparaanha kaalam: 12:55:51 to 14:41:20
-Sunset: 16:26:49
-
-2026/12/10: Thursday, Guru
-Sunrise:  07:40:19
-Maadhyaanhika kaalam: 11:10:55 to 12:56:13
-Aparaanha kaalam: 12:56:13 to 14:41:31
-Sunset: 16:26:49
-
-2026/12/11: Friday, Bhrugu
-Sunrise:  07:41:13
-Maadhyaanhika kaalam: 11:11:28 to 12:56:35
-Aparaanha kaalam: 12:56:35 to 14:41:43
-Sunset: 16:26:51
-
-2026/12/12: Saturday, Sthira
-Sunrise:  07:42:05
-Maadhyaanhika kaalam: 11:12:01 to 12:57:00
-Aparaanha kaalam: 12:57:00 to 14:41:58
-Sunset: 16:26:57
-
-2026/12/13: Sunday, Bhanu
-Sunrise:  07:42:54
-Maadhyaanhika kaalam: 11:12:34 to 12:57:24
-Aparaanha kaalam: 12:57:24 to 14:42:14
-Sunset: 16:27:04
-
-2026/12/14: Monday, Indu
-Sunrise:  07:43:42
-Maadhyaanhika kaalam: 11:13:07 to 12:57:49
-Aparaanha kaalam: 12:57:49 to 14:42:32
-Sunset: 16:27:15
-
-2026/12/15: Tuesday, Bhowma
-Sunrise:  07:44:27
-Maadhyaanhika kaalam: 11:13:39 to 12:58:15
-Aparaanha kaalam: 12:58:15 to 14:42:51
-Sunset: 16:27:28
 
 2026/12/16: Wednesday, Sowmya
 Sunrise:  07:45:10
@@ -128,3 +82,48 @@ Sunrise:  07:45:51
 Maadhyaanhika kaalam: 11:14:43 to 12:59:10
 Aparaanha kaalam: 12:59:10 to 14:43:36
 Sunset: 16:28:03
+
+2026/12/18: Friday, Bhrugu
+Sunrise:  07:46:30
+Maadhyaanhika kaalam: 11:15:15 to 12:59:38
+Aparaanha kaalam: 12:59:38 to 14:44:01
+Sunset: 16:28:24
+
+2026/12/19: Saturday, Sthira
+Sunrise:  07:47:06
+Maadhyaanhika kaalam: 11:15:46 to 13:00:06
+Aparaanha kaalam: 13:00:06 to 14:44:26
+Sunset: 16:28:47
+
+2026/12/20: Sunday, Bhanu
+Sunrise:  07:47:40
+Maadhyaanhika kaalam: 11:16:17 to 13:00:36
+Aparaanha kaalam: 13:00:36 to 14:44:55
+Sunset: 16:29:14
+
+2026/12/21: Monday, Indu
+Sunrise:  07:48:11
+Maadhyaanhika kaalam: 11:16:47 to 13:01:06
+Aparaanha kaalam: 13:01:06 to 14:45:24
+Sunset: 16:29:43
+
+2026/12/22: Tuesday, Bhowma
+Sunrise:  07:48:40
+Maadhyaanhika kaalam: 11:17:17 to 13:01:36
+Aparaanha kaalam: 13:01:36 to 14:45:55
+Sunset: 16:30:14
+
+2026/12/23: Wednesday, Sowmya
+Sunrise:  07:49:07
+Maadhyaanhika kaalam: 11:17:47 to 13:02:07
+Aparaanha kaalam: 13:02:07 to 14:46:27
+Sunset: 16:30:48
+
+2026/12/24: Thursday, Guru
+Sunrise:  07:49:31
+Maadhyaanhika kaalam: 11:18:16 to 13:02:38
+Aparaanha kaalam: 13:02:38 to 14:47:01
+Sunset: 16:31:24
+
+
+Shubham
